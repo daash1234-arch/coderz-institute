@@ -1,0 +1,573 @@
+/*-------width:100% مع padding بيخلي الكرت يطلع أعرض من مكانه.*/
+*{
+  box-sizing: border-box;
+}
+:root{
+    --Pagebackground:#f4f6f8;
+    --searchbk:#f4f6f8;
+    --maintext:#193344;
+    --greenaccent:#125e60;
+    --welcomeactivelinkbg:#E5f3f0;
+    --welcomeactivelinkborder:#c4e2dd;
+    --statusandcountbg:#f0f3f6;
+    --statusandcounttext:#405766;
+    --featurecardbg:#193d50;
+    --featurecarddescription:#dce9ef;
+    --addacourse:#b8c7cf;
+    --cardsheaderbg:#ffffff;
+    --descriptionsecondarytxt:#526775;
+    --welocomedesription:#405e69;
+    --cardborder:#dce4e9;
+    --dividersandtrack:#e3e9ee;
+    --dateboxbg:#fdf1e3;
+    --datebaxtxt:#8a4b0f;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--Pagebackground);
+     width:92%;
+    max-width: 1180px;
+    margin-inline: auto;
+   border:5px var(--Pagebackground)
+   
+}
+
+p{
+    font-size: 16px;
+    /*line-height: 1.7;*/
+}
+/* ----------------------main header -----------------------*/
+.headpage{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    height: fit-content;
+    background-color: var(--cardsheaderbg);
+    border-radius: 10px;
+    flex-wrap: wrap;
+     margin-top: 20px;
+}
+
+.title{
+    padding-inline: 30px;
+}
+
+.title h2{
+    margin-bottom: 0;
+}
+
+.desctitle{
+   font-size: 14px;
+    color: var(--descriptionsecondarytxt);
+    margin-top: 0;
+   
+}
+.search{
+   
+    max-width: 380px;
+    flex:1;
+    height: fit-content;
+    border: 1px solid var(--Pagebackground);
+    border-radius: 20px;
+    color: var(--descriptionsecondarytxt);
+    background-color: var(--searchbk);
+    
+}
+
+.student{
+    display:flex;
+}
+.infostudent{
+    padding-inline:20px;
+}
+.firstletter{
+         /*-----border circle---*/  
+        display:flex;    
+        border: 1px solid var(--greenaccent);
+        background-color: var(--greenaccent);
+        color: var(--cardsheaderbg);
+        justify-content:center;
+        align-items: center;
+        width:40px;
+        height: 40px;
+        /*padding: 5px;*/
+        font-weight: 700;
+        border-radius: 50%;
+
+       
+}
+.name{
+    font-weight: 700;
+    margin-bottom: 0;
+} 
+/*  الجزءالخاص بتغيير header الرئيسي لحالو*/
+
+@media (max-width:600px) {
+    .search{
+        order: 3;           /* بنزل بعد معلومات الطالبة حسب طلب لأنو حطيت flex:1*/
+        flex-basis: 100%;   /* سطر كامل */
+        max-width: none;   /* يلغي حد 380px */
+        }
+    }
+    /*--------------end main header---------------------------*/
+
+    /*---main page--------*/
+    .page{
+        display:grid;
+        grid-template-columns:auto 1fr ;
+        /*grid-template-columns: 200px 1fr ;*/
+        background-color: var(--Pagebackground);
+        /*  المربع بيطول ويقصر مع الشاشة
+ السبب بالأب .page. لأنه display: flex or grid 
+كل الأولاد افتراضيًا بيتمطوا ليصيروا بطول أطول واحد (هاد اسمه align-items: stretch).
+ لما تصغري الشاشة، الترحيب والكروت بيطولوا، فالقائمة بتطول معهم.
+        */
+       /* مافي ولا مربع بمط  */
+        align-items: start;  /* كل عنصر بطول محتواه بس */
+        
+    
+    }
+ /*------------sides menu----------*/   
+.menu{
+    display: grid;
+    grid-template-columns: 200px ;
+    row-gap: 24px;
+    margin-top: 20px;
+  
+   
+  
+}
+/*------side first menu---*/
+ .menu1{
+   
+    padding: 20px ;
+    border: 1px solid var(--cardborder) ;
+    background-color: var(--cardsheaderbg);
+    font-weight: 700;
+ }
+ .menu1 a{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;   /* مسافة جوا كل بند */
+}
+.menu1 ul{
+  display: flex;
+  flex-direction: column;
+  gap: 4px;            /* مسافة بين البنود */
+}
+ul{
+  list-style: none;  /* يشيل النقط */
+  padding: 0;
+  margin: 0;
+  
+}
+a{
+  text-decoration: none;  /* يشيل الخط تحت الرابط */
+  color: var(--statusandcounttext);         /* ياخد لون النص بدل الأزرق */
+}
+ .mycourse{
+    display:flex;
+    justify-content: space-between;
+ }
+/*----------------border active side first menu ----*/
+ .active{
+    background-color: var(--welcomeactivelinkbg);
+    border: 1px solid var(--welcomeactivelinkborder);
+    border-radius: 12px;
+ }
+
+ .count{ 
+    /*-----border circle no---*/    
+        display: flex;
+        background-color: var(--statusandcountbg);
+        border: 1px solid var(--statusandcountbg);
+        color:var(--statusandcounttext);
+        justify-content:center;
+        align-items: center;
+        width:20px;
+        height: 20px;
+        font-weight: 700;
+        border-radius: 50%;
+    }
+/*------------end side first menu----------*/
+/*--------side second menu----------*/
+
+.menu2{
+   
+    border:1px solid var(--cardborder);
+    padding: 5px ;
+      border: 1px solid var(--cardborder) ;
+    background-color: var(--cardsheaderbg);
+     font-weight: 700;
+    
+ }
+ .days{
+    
+    display:flex;
+    font-size: 10px;
+    justify-content: start;
+    align-items: center;
+    gap: 5px;
+    border-bottom:1px solid var(--dividersandtrack);
+    
+   
+    
+ }
+
+/*--- جعل التاريخ على الطرف وتثبيت الارتفاع والعرض----*/
+ .date{
+    display: flex;
+    border: 1px solid var(--dateboxbg);
+    background-color: var(--dateboxbg);
+    color: var(--datebaxtxt);
+    width:52px;
+    height: 56px;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    border-radius: 12px;
+    margin: 0;
+     font-weight: 700;
+     flex-wrap: wrap;
+}
+/*------جعل الكلام بجنب التاريخ تحت بعض--*/
+.group{
+    display:flex;
+    flex-direction: column;
+   
+}
+
+ .coursename{
+    margin-bottom: 0;
+    font-weight: 700;
+    
+ }
+ .datetime{
+    margin-top: 0;
+    font-weight: 300;
+ }
+
+ /*------   end side second menu---*/
+ /*-----start welcome page----*/
+ .main1{
+   display:flex;
+    flex-direction: column;
+    gap:24px;
+    margin-right: 20px;
+    flex :1;/* عشان ياخذ المساحة الباقية جنب القائمة ويصغر معها بدل ما يكون العرض ثابت*/
+
+ }
+ .welcome{
+   
+    
+    display: flex;
+     border: 1px solid var(--welcomeactivelinkborder);
+    background-color: var(--welcomeactivelinkbg);
+    border-radius: 10px;
+    margin-top: 20px;
+    /* جعل مسافه بين الزر والكلام الخاص بالزر يكون بالوسط*/
+    justify-content: space-between;
+    align-items: center;
+    padding:10px;
+    
+    flex-wrap: wrap;
+   
+ }
+
+ .button{
+    display:inline-block;
+    border: 1px solid var(--greenaccent);
+    background: var(--greenaccent);
+    color: var(--cardsheaderbg);
+    font-size: 14px;
+    border-radius: 20px;
+    padding-inline:20px;
+    padding-block: 10px;
+    margin-left: 30px;
+ }
+
+ .detail{
+     color: var(--welocomedesription);
+ }
+ /*----------end welcome border------*/
+
+ /*-------اfirst cards -------*/
+ .No{
+    font-size: 18px;
+    font-weight: 800;
+ }
+ .cards{
+    display: grid;
+    /* هاي الابعاد ثابتة */
+    /*grid-template-columns: repeat(4,220px);*/
+  /*minmax(160px, 1fr)كل كرت أصغر من 160px وأكبر شي من ياخد من المساحه.
+    auto-fit: المتصفح بيحسب لحاله قديش كرت بيوسع بالسطر. شاشة عريضة بيصفوا 4 جنب بعض، بتضيق بيصيروا 2، بالموبايل واحد.
+    repeat: كرر هالقاعدة لكل الأعمدة.*/
+    grid-template-columns: repeat(auto-fit,minmax(160px,1fr));
+    gap:16px;
+ }
+  .card{
+    
+   
+    border: 1px solid var(--cardborder);
+    border-radius: 12px;
+    background-color: var(--cardsheaderbg);
+    padding: 20px;
+    align-items: center;
+  }
+
+
+  /*----- end of the first cards--------*/
+/*------------detail cards----------------*/
+
+
+.ifomycourse{
+    display: flex;
+    justify-content: space-between;
+}
+
+.recordcourse{
+    color: var(--descriptionsecondarytxt);
+}
+
+
+
+/*-----------------------end detail cards-----------*/
+.courses{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:16px;
+   /*grid-template-columns: repeat(auto-fit,minmax(160px,1fr));
+    gap:16px;*/
+
+}
+/*----------------big blue box-----------------*/
+.bigform{
+    grid-column: span 2;
+    grid-row: span 2;
+    border:1px solid var(--featurecardbg);
+    background-color: var(--featurecardbg);
+    color: var(--dividersandtrack);
+    padding: 5px 10px;
+}
+.BDheader{
+    color: var(--cardsheaderbg);
+}
+.card1header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+  
+.card1header .name1 ,.card1header .name2 {
+   
+    border: 1px solid var(--statusandcounttext);
+    border-radius: 10px;
+    background-color: var(--statusandcounttext);
+    padding-inline: 10px;
+    padding-block: 10px;
+    
+}
+.steps{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    list-style: none;/*------remove the No on the list----*/
+    margin-bottom: 100px;
+
+}
+/******another soluation  display :inline-flex .check*/
+.steps li{
+  display: flex;
+  align-items: center;   /* --الدائرة والكلام بنفس المستوى --*/
+  gap: 10px;             /* --مسافة بين الدائرة والكلام --*/
+}
+/*-----*/
+.done .check{
+
+    display: flex;
+     /*    -----border circle no---    */
+   
+     background-color: var(--addacourse);
+        border: 1px solid var(--statusandcounttext);
+        color:var(--statusandcountbg);
+        justify-content:center;
+        align-items: center;
+        padding: 5px 5px;
+        width:24px;
+        height: 24px;
+        font-weight: 700;
+        border-radius: 50%;
+   
+}
+ .check{
+    display: flex;
+     /*    -----border circle no---    */
+   
+     background-color: var(--descriptionsecondarytxt);
+        border: 1px solid var(--descriptionsecondarytxt);
+        color:var(--statusandcountbg);
+        justify-content:center;
+        align-items: center;
+        padding: 5px 5px;
+        width:24px;
+        height: 24px;
+        font-weight: 700;
+        border-radius: 50%;
+    
+}
+ 
+
+
+/*-----------------bar progress change width only--   نسبة التعبئة -------*/
+ .bar{
+  height: 8px;              /* بدون طول ما بيبيّن */
+  background: #e5e7eb;      /* رمادي فاتح للجزء الفاضي */
+  border-radius: 10px;
+  overflow: hidden; /* أي شي بيطلع برا حدوده بيختفي */
+}
+.fill{
+  height: 100%;             /* ياخد نفس طول .bar */
+  background:var(--statusandcounttext);
+}
+
+/*  ----------------end bar progress---------------*/
+ .bartxt .txt{
+    display: flex;
+    justify-content: space-between;
+ }
+
+ /*---------progress bar----*/
+
+
+ 
+ .bartxt .button{
+    display:inline-block;
+    border: 1px solid var(--cardsheaderbg);
+    background: var(--cardsheaderbg);
+    color: var(--featurecardbg);
+    
+ }
+
+
+/*-------------end big blue box----------------*/
+
+/*---------------start the cards-------------------*/
+.cardheader1 {
+    display: flex;
+    border: 1px solid var(--cardborder);
+    background-color: var(--cardsheaderbg);
+    border-radius: 10px;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    /* البطاقة تملأ الخلية في الشبكة بدل عرض px ثابت */
+    width: 100%;
+    padding: 10px;
+}
+
+.collect{
+    display:flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+
+.tag{
+    display: inline-block;
+    color: var(--statusandcounttext);
+    font-weight: 900;
+    border: 2px solid var(--statusandcountbg);
+    border-radius: 10px ;
+    background: var(--statusandcountbg);
+    padding: 5px 10px;
+}
+
+.type{
+    display:inline-flex;
+    border: 2px solid var(--statusandcountbg);
+    background: var(--statusandcountbg);
+    border-radius: 10px;
+    padding: 2px 5px;
+}
+
+.classno{
+    color: var(--addacourse);
+}
+
+.do{
+    font-size: 20px;
+    font-weight: 900;
+    margin-top: 4px;
+    margin-bottom: 2px;
+}
+
+.decribe{
+    color: var(--descriptionsecondarytxt);
+    padding-bottom: 20px;
+    margin-bottom: 0;
+}
+/*------------add course card-------------------*/
+
+.cardheader2 {
+    display: flex;
+    border-style: dashed;
+    border-color:   var(--cardborder);
+    background-color: var(--Pagebackground);
+    flex-direction: column;
+    justify-content:center;
+    align-items:center;
+    flex-wrap: wrap;
+    /* البطاقة تملأ الخلية في الشبكة بدل عرض px ثابت */
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.cardheader2 .tag{
+    background-color: var(--cardsheaderbg);
+   text-align: center;
+     padding: 5px 5px;
+    width:35px;
+    height: 35px;
+    font-weight: 700;
+    border-radius: 50%;
+}
+
+.addcourse{
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/*--------- الإنتهاء من الكروت */
+/*-------footer--*/
+.footer{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--cardsheaderbg);
+    border: 1px solid var(--cardsheaderbg);
+    border-radius: 10px;
+    
+}
+.footer p{
+    font-size: 12px;
+    color: var(--addacourse);
+}
+/***media*/
+@media (max-width: 900px){
+  .courses{ grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px){
+  .page{ grid-template-columns: 1fr; }   /* القائمة فوق والمحتوى تحت */
+  .menu{ grid-template-columns: 1fr; }
+  .courses{ grid-template-columns: 1fr; }
+  .bigform{ grid-column: auto; grid-row: auto; }  /* يلغي الـ span */
+  .main1{ margin-right: 0; }
+}

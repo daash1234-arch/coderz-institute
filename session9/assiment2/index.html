@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+
+ <html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- يسمح بتناسب الصفحة مع أحجام الشاشات المختلفة -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>معهد Coderz</title>
+    <!-- ربط ملف التنسيق CSS -->
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    
+<!---------- main page header-->
+
+    <header class="headpage">
+        <div class="title">
+            <h2>أكاديمية الويب</h2>
+            <p class="desctitle">لوحة الطالب</p>
+        </div>
+        <div class="search">
+            <span >ابحث عن درس أو دورة</span>
+        </div>
+
+        <div class="student">
+            <p class="firstletter">س</p>
+            
+            <div class="infostudent">
+                <p class="name">ساره أحمد</p>
+                <p class="desctitle">مسار علوم الويب</p>
+            </div>
+        </div>
+    </header>
+
+<!--                    END            -->
+
+<!----              detail              -->
+
+    <main class="page">
+        <div class="menu">
+            <nav class="menu1">
+                <h3>القائـمـة</h3>
+                <ul>
+                    <li><a href="#"  class="active">نظره عامه</a></li>
+                    <li><a href="#">إحصائياتي</a></li>
+                    <li><a href="#" class="mycourse">دوراتي <span class="count">5</span></a></li>
+                    <li><a href="#" class="mycourse">المواعيد <span class="count">3</span></a></li>
+                </ul>
+            </nav>
+
+            <div class="menu2">
+                <p>المواعيد القادمة</p>
+                
+                <div class="days">
+                    <p class="date">13 ديسمبر </p>
+                    <div class="group">
+                        <p class="coursename">تسليم تطبيق grid </p>
+                        <p class="datetime">الأحد 11:59 مساءا</p>
+                    </div>
+                </div>
+
+                <div class="days">
+                    <p class="date">15 ديسمبر </p>
+                    <div class="group">
+                        <p class="coursename">اختبار flexbox القصير </p>
+                        <p class="datetime">الثلاثاء 6:00 مساءا</p>
+                    </div>
+                </div>
+                
+                <div class="days">
+                    <p class="date">17 ديسمبر </p>
+                    <div class="group">
+                        <p class="coursename">مراجعة المشروع مع المدرب </p>
+                        <p class="datetime">الخميس 5:30 مساءا</p>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+
+
+                 <!-----  welcome part +details  first card-->
+                 
+        <div class="main1">
+                    <div class="welcome">
+                        <div >
+                            <p >الأسبوع الأول في مسار تطوير الويب</p>
+                            <h2>أهلا ساره ،تابعي من حيث توقفتي</h2>
+                            <p class="detail">انهيت 60% من دوره flexbox، وتبقت 4 دروس قبل أن تبدئي مرحلة التنسيق في مشروعك.</p>
+                        </div>
+                        <button class="button">تابعي التعلم</button>
+                    </div>
+                  
+                    <div class="cards"> 
+                         <div class="card" >
+                            <p>دروس مكتمله</p>
+                            <p class="No">24</p>
+                            <p>4 دروس هذا الاسبوع</p>
+                        </div>
+
+                        <div class="card" >
+                            <p>ساعات التعلم</p>
+                            <p class="No">18</p>
+                            <p>خلال هذا الشهر</p>
+                        </div>
+                        
+                        <div class="card" >
+                            <p>ايام متتالية</p>
+                            <p class="No">7</p>
+                            <p> اطول سلسلة لك</p>
+                        </div>
+                         <div class="card" >
+                            <p> متوسط الإختبارت</p>
+                            <p class="No">85%</p>
+                            <p>في آخر 3 اختبارات</p>
+                        </div>
+                    </div>
+
+            <!--------END-------------->
+            
+           <!--------باقي الكروت-->         
+            <div class="upcoming">
+
+                <div class="ifomycourse">    
+                    <h2>دوراتي</h2>
+                    <p class="recordcourse"> 5 دورات مسجله</p>
+                </div>
+                
+                <div class="courses">
+                 <!-----big form-->
+                    <div class="bigform"> 
+                        <div class="card1header">
+                            <p class="name1">مشروع</p>
+                            <p class="name2"> المرحلة 3 من 3</p>
+                        </div>
+                   
+                  
+                         <div class="bigdatail">
+                                <h3 class="BDheader">مشروع الصفحة الشخصية</h3>
+                                <p class="BDdetails">اجمعي ما تعلمتيه في صفحة واحدة :شريط تنقل ،وبطاقات لأعمالك ،ونموذج تواصل يعمل على كل الشاشات.</p>
+                        </div>
+
+
+                            <!----list -->
+                            <ol class="steps">
+                                <li class="done"><span class="check">✓</span>تخطيط أقسام الصفحة على الورق </li>
+                                <li class="done"><span class="check">✓</span>بناء الهيكل باستخدام HTML </li>
+                                <li ><span class="check">3</span>التنسيق والتجاوب باستخدامFlexbox و Grid </li>
+                            </ol>
+                        <!---------------------bar progress change width only -->
+                        <div class="bar">
+                            <div class="fill" style="width: 65%"></div>
+                        </div>
+                   <!---------------------bar end-->
+
+                        <div class="bartxt">
+                           <div class="txt">
+                                <p>مرحلتان من 3</p>
+                                <p> %65 </p>
+                            </div>
+                            <button class="button">متابعة المشروع</button>
+                        </div>
+
+                    </div>
+                   
+                     <!-------end   -->
+
+                   <!-------small cards--------->
+                    
+                        <!-----card 1 -->
+                        <div class="cardheader1">
+                            <div class="collect">
+                                <p class="tag">HTML</p>
+                                <p class="type">مكتملة</p>
+                            </div>
+                            <p class="do">بناء صفحة الويب</p>
+                            <p class="decribe"> العناوين والفقرات والروابط والصور والنماذج.</p>
+                                <!---------------------bar progress change width only -->
+                            <div class="bar">
+                                <div class="fill" style="width: 100%"></div>
+                            </div>
+                            <!---------------------bar end-->
+                            <div class="collect" >
+                                    <p >8 من 8 دروس</p>
+                                    <p >100%</p>
+                            </div>
+                        </div>
+                        <!------end card 1-->
+
+
+
+                        <!------card2    -->
+                        <div class="cardheader1">
+                            <div class="collect">
+                                <p class="tag">CSS</p>
+                                <p class="type">قيد التعلم</p>
+                            </div>
+                            <p class="do">تنسيق الصفحة</p>
+                            <p class="decribe">الألوان والخطوط والمسافات ونموذج صندوق</p>
+                                 <!---------------------bar progress change width only -->
+                            <div class="bar">
+                                <div class="fill" style="width: 80%"></div>
+                            </div>
+                            <!---------------------bar end-->
+                            <div class="collect">
+                                <p >8 دروس من 10 دروس</p>
+                                <p >80%</p>
+                            </div>
+                        </div>
+
+
+                        <!--   card 3-->
+                        <div class="cardheader1">
+                            <div class="collect">
+                                <p class="tag">Flex</p>
+                                <p class="type">قيد التعلم</p>
+                            </div>
+                            <p class="do">ترتيب العناصر</p>
+                            <p class="decribe">المحاذاه والتوزيع والإلتفاف داخل صف أو عمود</p>
+                                <!---------------------bar progress change width only -->
+                            <div class="bar">
+                                <div class="fill" style="width: 60%"></div>
+                            </div>
+                            <!---------------------bar end-->
+                            
+                            <div class="collect">
+                                <p> 6 من 10 دروس</p>
+                                <p>60%</p>
+                            </div>
+                        </div>
+
+                        <!--   card 4-->
+                        <div class="cardheader1">
+                            <div class="collect">
+                                <p class="tag">Grid</p>
+                                <p class="type">بدأت حديثا </p>
+                            </div>
+                            <p class="do">الصفوف والأعمدة</p>
+                            <p class="decribe">شبكات البطاقات والمناطق المسماة والتجاوب </p>
+                                <!---------------------bar progress change width only -->
+                            <div class="bar">
+                                <div class="fill" style="width: 30%"></div>
+                            </div>
+                            <!---------------------bar end-->
+                            
+                            <div class="collect">
+                                <p>3 من 10 دروس</p>
+                                <p>30%</p>
+                            </div>
+                        </div>
+                       
+
+
+                        <!------card5  Add card  -->
+                        <div class="cardheader2">
+                            <div class="addcourse">
+                                <p class="tag">+</p>    
+                                <p class="do">أضيفي دورة جديدة</p>
+                                <p class="decribe">دورتنا JavaScript و Git بانتظارك</p>
+                            </div>
+                        </div>
+                </div>
+                    <!-------End cards section -->  
+    
+            </div> 
+                    
+             <!---main setion  End  welcome and cards-->
+
+            
+        </div>
+       
+
+    </main>
+<footer class="footer">
+    <p>أكاديمية الويب - لوحة الطالب</p>
+    <p>بيانات  تجريبية لأغراض التدريبية </p>
+</footer>
+
+
+</body>
+    </html> 
