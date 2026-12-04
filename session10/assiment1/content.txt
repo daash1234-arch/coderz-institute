@@ -1,0 +1,6 @@
+تم استخدام absolute للكرت المراد تغيره بين اللغتين 
+ولكن parent يجب ان يحتوي على position relative
+وذلك ليبقى ضمن الحدود
+position: absolute;
+    top:14px;
+    inset-inline-end: 14px;
