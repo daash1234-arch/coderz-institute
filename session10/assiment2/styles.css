@@ -1,0 +1,165 @@
+* { box-sizing: border-box; }/* يجعل الحجم زي ما هو مكتوب تمام */
+:root{
+
+    --pagebk:#f1f7f6;
+    --panelsinversetxt:#ffffff;
+    --schdulebk:#ffffff;
+    --Accent:#0f766e;
+     --Accentbk:#0f766e;
+    --primarytxt:#163a3b;
+    --secondarytxt:#587472;
+    --borders:#cfe3df;
+    --palebk:#ddf3ee;
+
+
+}
+
+body{
+    background-color: var(--pagebk);
+    width: 92%;
+    max-width: 1080px;
+    padding-bottom: 30px;/*--وسعت الصفحة من تحت عشان لما انزل بالصفحة للأسفل تنزل الكبسة كعي تحت الكلام*/
+    margin: auto;
+
+}
+p{
+    color:var(--secondarytxt);
+     font-size: 13px;
+     margin-top: 1px;
+   
+}
+ .headerpage{
+    display: flex;
+    background-color: var(--panelsinversetxt);
+    margin-top: 20px;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 10px;
+   
+ }
+
+ .headerpage h3{
+    color: var(--Accent);
+    
+ }
+ .headerpage p{
+         font-size: 13px;
+ }
+
+ main{
+    background-color: var(--palebk);
+    border: 1px solid var(--borders);
+    padding-inline: 20px;
+ }
+ .t1{
+    color: var(--Accent);
+    font-weight: 900;
+    margin-top: 20px;
+ }
+ main h2{
+    margin-block: 0;
+ }
+ 
+ 
+.caption{ 
+    position: sticky;
+    top: 0;
+   /* z-index: 1; */
+    background-color: var(--Accentbk);
+    color: var(--panelsinversetxt);
+    padding: 10px;
+    border: 1px solid var(--borders);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    font-size: 20px;
+ }
+ 
+ /* جدول برنامج اليوم */
+ .daysecd{
+    display:flex;
+    flex-direction: column;
+    height: 300px;
+    overflow: auto;
+    margin-bottom: 20px;
+ }
+ 
+
+ .schdule{
+    display: flex;
+    background-color: var(--schdulebk);
+    padding-top: 10px;
+    border-bottom: 1px solid var(--borders);
+ }
+  .time{
+    color: var(--Accent);
+    padding-inline: 10px;
+  }
+  .active{
+    font-weight: 900;
+    margin-bottom: 0;
+  }
+  .schdule p{
+    margin-top: 0;
+  }
+  /*-----end---*/
+
+  .sponsor{
+    font-weight: 900;
+  }
+
+  /* جدول شركاء اليوم*/
+  .scrollbox{
+    overflow: auto;
+    background-color: var(--schdulebk);
+    border: 1px solid var(--borders);
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+   
+  }
+
+  .type-row{
+    display: flex;
+    gap:16px;
+    padding-inline: 30px;
+    width:1218px;
+  }
+  .type{
+    padding-inline: 25px;
+    padding-block: 15px;
+    background-color: var(--palebk);
+    color: var(--primarytxt);
+  }
+
+  /*-------------end----*/
+.helpsection{
+  
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    background-color: var(--schdulebk);
+    padding-inline: 20px;
+    padding-top: 10px;
+    border: 1px solid var(--borders);
+    border-radius: 20px;
+    font-weight: 900;
+     
+}
+
+ 
+a{
+    text-decoration: none;
+}
+
+.button{
+    padding-inline: 15px;
+    padding-block: 5px;
+    background-color: var(--Accentbk);
+    color: var(--panelsinversetxt);
+    border-radius: 20px;
+    position: fixed;
+    inset-inline-end:170px;
+    bottom:20px;
+   
+
+}
