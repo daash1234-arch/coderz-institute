@@ -1,0 +1,33 @@
+حتى تظهر 
+الشارات بالمكان على طرف الشمال وتتغير حسب اللغه 
+inset-inline-end: 12px;/*add*/
+ /* right:12px;*/
+
+حتى ندخل الشارات داخل الكروت لأن 
+ خاص بالكروت وحتى نجعلها تتبع الأب يجب تغييرposition:absolute;
+من static to relative
+/*position:static;*/remove
+  position: relative;/*add*/
+
+لتقديم الورقه المهمة على الورقعه العامة تم تغيير z-index
+للطرفين وعكس الأرقام
+ z-index:2;/*change the No from 1  to 2 */
+
+حتى تظهر الكروت تحت بعض لما تصغر الشاشه
+ @media 
+  /*grid-template-columns:repeat(3,1fr);*/remove
+    grid-template-columns: 1fr;/*add
+
+ لجعل العنوان آخر طلبات الحجز يبقى في مكانو تم 
+ كتابة امر top = 0;
+  top:0;/* add this command to stick title in the top */ 
+  height: 280;/*add hieght*/حسب الطلب
+
+  لجعل الفعاليات القادمة تحتوي على scroll تم تغيير ما يلي 
+  بتحويلها من visible to auto
+ /*overflow-x:visible;*/
+  overflow-x: auto;/* add*/
+
+حتى يبقى الرابط ثابت على الشاشة
+   /* position:absolute;*/
+  position:fixed;/*حتى يبقى ثابت*/
