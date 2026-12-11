@@ -52,8 +52,9 @@ align-items:flex-start;
     border-radius: 24px;
     padding: 32px;
     min-height: 360px;
-    box-shadow: 24px 8px rgba(0, 8, 24, 0.08);
+   box-shadow: 0 8px 24px rgba(23, 43, 68, 0.08);
 }
+
 
 .board-text{
     display: flex;
