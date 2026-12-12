@@ -437,9 +437,22 @@ a:focus-visible{
     margin-bottom: 0;
     color: var(--secondarytxt);
 }
-
-
-
+/*  courses html*/
+/*------page head in courses course contact متكرر بثلاث ملفات */
+.page-head{
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-top:40px;
+    padding-bottom: 32px;
+}
+.page-head p{
+    color:var(--secondarytxt);
+    margin-bottom: 0;
+}
+.page-head .eyebrow { 
+    color: var(--primary); 
+}
 
 
 
@@ -482,7 +495,7 @@ a:focus-visible{
     }
 h2{
     font-size: 24px;
-    
+
 }
 h3{
     font-size: 18px;

@@ -1,0 +1,35 @@
+
+/*------page head btn*/
+.section-links{
+    display: flex;
+    gap:12px;
+    flex-wrap: wrap;
+    margin-bottom: 32px;
+    
+
+}
+.section-links a{
+    border:1px solid var(--border);
+    border-radius: 999px;
+    padding: 8px 18px;
+    font-size: 14px;
+    background-color: var(--cardheadersectionsbkg);
+    color:var(--maintxt);
+    text-decoration: none;
+}
+
+/* -- group head */
+.group-head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+
+}
+.group-head h2{
+    margin: 0;
+}
+.group-head span{
+    font-size: 13px;
+    color: var(--secondarytxt);
+}
