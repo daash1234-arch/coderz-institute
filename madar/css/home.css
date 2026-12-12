@@ -145,6 +145,45 @@ align-items:flex-start;
     color:var(--secondarytxt);
 }
 
+/*----------Second section S2 in shared.css---------------*/
+/*----------Third section S3---------------*/
+.skills-board{
+    display: grid;
+    grid-template-columns: repeat(3,180px);
+    grid-template-rows: repeat(2,64px);
+    gap: 24px;
+    justify-content: center;
+    align-content: center;
+    place-items: center;/* من غيرها المربعات الخمسة رح تلزق ببداية خلاياها(يمين وفوق)بدل ما تكون بالنص*/
+    background-color: var(--cardheadersectionsbkg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    height: 280px;
+}
+.skill{
+    display: grid;
+    place-items: center;
+    width: 140px;
+    height: 44px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    background-color: var(--greenlight);
+    color: var(--primary);
+
+}
+.skill-special{
+    background-color: var(--maintxt);
+    color: var(--cardheadersectionsbkg);
+    justify-self: start;/*عشان يلزق اول ما نفتح الصفحة*/
+   align-self: end;/*بينزله لتحت الخلية*/
+}
+
+
+
+
+
 
 
 
@@ -164,8 +203,10 @@ align-items:flex-start;
         max-width: none;
     }
 
-
-
+    /*----section 3----*/
+    .skills-board{
+        grid-template-columns: repeat(3,160px);
+    }
 }
 
 @media (max-width: 639px){
@@ -193,6 +234,17 @@ align-items:flex-start;
     padding: 10px 12px;
     font-size: 20px;
     }
+    /*----------Third section S3---------------*/
+.skills-board{
+    grid-template-columns: repeat(2,120px);
+    grid-template-rows: repeat(3,64px);
+    gap: 12px;
+    padding: 16px;
+    
+}
+.skill{
+    width: 108px;
+}
 
 }
 
