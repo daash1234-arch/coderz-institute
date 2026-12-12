@@ -8,6 +8,7 @@ ul {
 --cardheadersectionsbkg:#ffffff;
 --greenlight:#E1F3EF;
 --maintxt:#172B44;
+--footerbkg:#172B44;
 --secondarytxt:#526477;
 --border:#D7E0EA;
 --primary:#0F766E;
@@ -70,6 +71,11 @@ h3{
     font-weight: 700;
 }
 
+/* لإزاله النقاط او اي شي في List*/
+ul{
+        list-style: none;
+}
+
 /*----عنوان القسم الصغير وهو السطر الأخضر فوق العنوان الكبير*/
 .eyebrow {
   font-size: 13px;
@@ -78,9 +84,12 @@ h3{
   color:var(--primary);
 }
 
+/*------------section block-------------*/
 .section{
     padding-block: 48px;
 }
+
+
 /* ---------- 2) Shared (used in more than one section) ---------- */
 
 .container { 
@@ -136,8 +145,8 @@ border-bottom: 1px solid var(--border);
      line-height: 1.2;
      margin-bottom: 0;
   
-
 }
+
 .object{
     font-size: 11px;
     color: var(--secondarytxt);
@@ -146,7 +155,6 @@ border-bottom: 1px solid var(--border);
 .header-link{
     display:flex;
     gap:8px;
-    list-style: none;
     flex-wrap: wrap;
 }
 .header-link a{
@@ -165,18 +173,21 @@ border-bottom: 1px solid var(--border);
     background-color: var(--greenlight);
     color: var(--primary);
 }
+
+/*-------------عندما نشغل tab keyboard ----*/
 a:focus-visible{
    outline: 3px solid var(--focuslink); 
    outline-offset: 4px;
-
  }
- 
+
+
+ /* aria-current="page" هاي لتحديد اسم الصفحة إلى انت واقف عليها
+ أول ما تفتح الصفحه*/
  .header-link a[aria-current="page"] {
      background-color: var(--greenlight);
      color: var(--primary);
     font-weight: 700;
 }
-
 
 /*-------footer-----*/
 
@@ -258,10 +269,7 @@ a:focus-visible{
     font-size: 22px;
     font-weight: 700;
     text-decoration: none;
-
-
 }
-
 /*-----normal badge-----*/
 .badge{
     display: inline-block;
@@ -319,7 +327,6 @@ a:focus-visible{
     border: 1px solid var(--primary);
      color: var(--primary);
 }
-
 
 /* ----- بتكرر بين index section2 and courses ---*/
 .section-heading{
@@ -410,6 +417,26 @@ a:focus-visible{
 
 }
 
+/*--section4  شريط الدعوة بتكرر في index courses course contact*/  
+.cta{
+    display: flex;
+    background-color: var(--greenlight);
+    padding: 24px;
+    border-radius: 16px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    
+}
+.cta h3{
+    margin: 0;
+}
+.cta p{
+    font-size: 14px;
+    margin-top: 6px;
+    margin-bottom: 0;
+    color: var(--secondarytxt);
+}
 
 
 
@@ -445,12 +472,17 @@ a:focus-visible{
 /***  mobile---*/
 
 @media (max-width: 639px){
+   /*على الموبايل الحاوية بتصير 100% - 32px، يعني 16px من كل جهة بدل 24.*/
+   /*هيك بتصير الحاوية 288، والمساحة جوا اللوحة 254، والشبكة (252)*/ 
+   /*كل الصفحة بتصير مطابقة للريفرنس على 390، لأنه هناك محسوبة على 16px من الجهتين.*/
+   .container { width: min(1120px, 100% - 32px); }
     h1{ 
     font-size: 30px;
     letter-spacing: -1px;/*---تباعد بين الحروف حسب ما هو مطلوب*/
     }
 h2{
     font-size: 24px;
+    
 }
 h3{
     font-size: 18px;
@@ -506,6 +538,11 @@ nav { width: 100%; }
     }
     .course-art{
     height: 96px;
+    }
+    /*section 4*/
+    .cta{
+        flex-direction: column;
+        align-items: flex-start;/*كل إشي بيلزق بالبداية (اليمين)*/
     }
 }   
 /*

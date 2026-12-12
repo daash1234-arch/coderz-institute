@@ -1,5 +1,5 @@
 
-/*------first section--------*/
+/*------first section S1--------*/
 .index-inner{
     display: grid;
     grid-template-columns: 1.05fr 1fr;
@@ -54,7 +54,6 @@ align-items:flex-start;
     min-height: 360px;
    box-shadow: 0 8px 24px rgba(23, 43, 68, 0.08);
 }
-
 
 .board-text{
     display: flex;
@@ -179,7 +178,6 @@ align-items:flex-start;
     justify-self: start;/*عشان يلزق اول ما نفتح الصفحة*/
    align-self: end;/*بينزله لتحت الخلية*/
 }
-
 
 
 
