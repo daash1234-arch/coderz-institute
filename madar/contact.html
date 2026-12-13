@@ -6,9 +6,10 @@
     <meta charset="UTF-8">
     <!-- يسمح بتناسب الصفحة مع أحجام الشاشات المختلفة -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>معهد Coderz</title>
+    <title>مدار | تواصل معنا</title>
     <!-- ربط ملف التنسيق CSS -->
-    <link rel="stylesheet" href="shared.css">
+    <link rel="stylesheet" href="css/shared.css">
+    <link rel="stylesheet" href="css/contact.css">
 </head>
 <body>
       <!------------------header site-->    
@@ -35,7 +36,66 @@
                 </nav>
             </div>
         </header> 
-        
+   <main>
+    <!------page- head-->
+    <div class="container page-head">
+        <p class="eyebrow">تواصل معنا</p>
+        <h1>خلّينا نساعدك تبدأ</h1>
+        <p>كل سؤال صغير ممكن يكون بداية خطوة مهمة. اختر طريقة التواصل المناسبة لك.</p>
+    </div>
+
+    <!--------first 2 cards  /*----بطاقة التواصل----*/  -->
+    <div class=" container contact-grid">
+        <!----first cart email تواصل معنا-->    
+        <article class="card contact-card">
+                <span class="contact-icon" aria-hidden="true">@</span>
+                <h2>اكتب لنا</h2>
+                <p>أسئلتك حول الدورات وخطة التعلّم.</p>
+                <a class="contact-link"  href="mailto:hello@madar.example" dir="ltr">hello@madar.example</a>
+        </article>
+
+         <!----second cart Telephone تواصل معنا-->
+         <!----dir ltr عشان اشاره + بتطلع مقلوبه-->    
+        <article class="card contact-card">
+                <span class="contact-icon" aria-hidden="true">☎</span>
+                <h2>اتصل بنا</h2>
+                <p>أوقات التواصل من 9 صباحًا إلى 5 مساءً.</p>
+                <a class="contact-link" href="tel:+96260000000" dir="ltr">+962 6 000 0000</a>
+        </article>
+    </div>
+        <!----question cards-->
+    <section class="container section " id="faq">
+        <span class="eyebrow">قبل ما تسأل</span>
+        <h2>أسئلة متكررة</h2>
+        <div class="contact-grid">
+            <!----first qauestion-->
+            <article class="card">
+                <h3>هل أحتاج خبرة سابقة؟</h3>
+                <p class="contact-txt">المسار الأساسي يبدأ من البداية. الأهم هو تخصيص وقت للتجربة والتطبيق.</p>
+            </article>
+            <!--- second question-->
+            <article class="card">
+                <h3>هل أستطيع مشاهدة خطة الدورة؟</h3>
+                <p class="contact-txt">نعم، تفاصيل الأسابيع والمهارات متاحة في صفحة أساسيات تطوير الويب.</p>
+            </article>
+            <!-- question 3-->
+            <article class="card">
+                <h3>كيف أجهّز نفسي للقاء؟</h3>
+                <p class="contact-txt">راجع دليل التحضير، وجهّز ملفاتك وأسئلتك قبل بدء اللقاء.</p>
+            </article>
+            <!----question 4-->
+             <article class="card">
+                <h3>أين أجد المواعيد؟</h3>
+                <p class="contact-txt">صفحة البرنامج تجمع اللقاءات والجدول الأسبوعي في مكان واحد.</p>
+            </article>
+            
+        </div>
+
+    </section>
+
+   </main>     
+
+
  <!------footer site-->
         <footer class="site-footer">
             <div class="container footer-inner">
