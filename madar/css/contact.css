@@ -53,12 +53,53 @@
     margin-bottom: 12px;
 
 }
-.contact-grid p{
+.contact-txt{
     font-size: 14px;
     color: var(--secondarytxt);
     margin: 0;
 }
+/*-------التنبيهات notice area---*/
+.notice-area{
+    position: relative;
+    height: 220px;
+    margin-bottom: 32px;
+}
+.notice {
+    position: absolute;
+    width: 440px;
+    max-width: calc(100% - 24px);
+    border-radius: 16px;
+    padding: 24px;
+}
+.notice p { 
+    margin: 0; 
+}
+.notice-back{
+    top: 24px;
+    inset-inline-start: 24px;
+    z-index: 1;
+    height: 190px;
+    padding-top: 132px;
+    font-size: 12px;
+    background-color: var(--greenlight);
+}
+.notice-front{
+    top:0;
+    inset-inline-start: 0;
+    z-index: 2;
+    min-height: 150px;
+    background-color: var(--cardheadersectionsbkg);
+    border: 1px solid var(--border);
+    box-shadow: 0 8px 24px rgba(23,43,68,0.08);
 
+}
+.notice-front h3{
+    margin: 10px 0 6px;
+}
+.notice-front p{
+    font-size: 13px;
+    margin: 0;
+}
 
 
 
@@ -67,7 +108,20 @@
     .contact-grid{
         grid-template-columns: 1fr;
         gap:16px;
-
-}
+    }
+    /*----notice area--*/
+    .notice-area { 
+        height: 250px;
+     }
+    .notice { 
+        padding: 20px; 
+    }
+    .notice-back {
+         height: 218px;
+          padding-top: 150px;
+         }
+    .notice-front {
+         min-height: 175px; 
+        }
 
     }
