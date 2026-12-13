@@ -1,0 +1,181 @@
+@charset "UTF-8";/* عشان التعليقات تطلع بالعربي في dev tools*/
+/* agenda box and aside*/
+.schedule-layout{
+    display: flex;
+    gap:32px;
+    align-items: flex-start;
+
+}
+.agenda-box{
+    min-width: 0;/*بتسمح للصندوق يصغر أقل من عرض محتواه. بدونها المحتوى العريض ممكن يدفش الصفحة ويعمل تمرير أفقي.*/
+    flex:1;/*معناها خود كل المساحة اللي بتضل بعد التذكير والفجوة. على 1440 بيطلع 1120 − 320 − 32 = 768، وهاد نفس الرقم بملف القياسات.*/
+    height: 440px;
+    overflow: auto;
+    background-color: var(--cardheadersectionsbkg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+
+}
+ .reminder{
+    /*  هي اختصار لثلاث قيم بالترتيب: flex-grow: 0 يعني ما بيكبر، و flex-shrink: 0 يعني ما بيصغر، و flex-basis: 320px يعني عرضه 320.*/
+    /*عرضه ثابت 320 دايماً بالكمبيوتر*/
+    flex: 0 0 320px;
+ }
+
+/*agenda title sticky on the top*/ 
+.agenda-title{
+    position: sticky;
+    top:0;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:12px;
+    padding: 20px 24px;
+    background-color: var(--maintxt);
+    color: var(--cardheadersectionsbkg);
+}
+
+.agenda-title h2{
+    margin: 0;
+    font-size: 20px;
+}
+
+/*--- session*/
+.session{
+    display: grid;
+    grid-template-columns: 88px 1fr;
+    padding:  24px;
+    gap: 20px;
+    border-bottom: 1px solid var(--border);
+
+}
+.session-time{
+    display: flex;
+    flex-direction: column;
+    gap:4px;
+    color: var(--primary);
+    font-weight: 700;
+}
+.session-day{
+    font-size: 14px;
+}
+.session-t{
+    font-size: 20px;
+}
+
+.session-detail h3{
+    font-size: 18px;
+    margin-block: 8px;
+
+}
+
+.session-detail p{
+    margin: 0 0 4px;/* المسافة بين الوصف والرابط: الـ p إلها margin-bottom افتراضي 16، وهاد كبير*/
+    font-size: 13px;
+    color: var(--secondarytxt);
+
+}
+.session-detail a{
+    font-size: 13px;
+    color: var(--primary);
+    text-decoration: none;
+}
+
+  /*------section 3 reminder card--*/
+  .reminder h2{
+    margin-block: 12px;
+  }
+  .reminder p{
+    color: var(--secondarytxt);
+    margin-bottom: 0;
+  }
+.reminder-action{
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    margin-top: 20px;
+
+}
+.reminder-link{
+    display: block;
+    text-align: center;
+    margin-top: 16px;
+    font-size: 14px;
+    color: var(--primary);
+    text-decoration: none;
+}
+
+/*-----الجدول الأسبوعي section 3*/
+
+.table-scroll{
+    overflow-x: auto;
+    background-color: var(--cardheadersectionsbkg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+table{
+    width: 100%;
+    min-width: 760px;
+    border-collapse: collapse;/*بيدمج حدود الخلايا مع بعض.*/
+}
+caption{
+    font-size: 13px;
+    padding: 16px 20px;
+    text-align: start;
+}
+th, td{
+    padding: 16px 20px;
+    font-size: 14px;
+    border-top:1px solid var(--border);
+    text-align: start;
+}
+th{
+    background-color: var(--greenlight);
+    color: var(--primary);
+}
+
+
+ @media (max-width: 1023px) {
+
+    /*لما تحط flex-direction: column على الأب، الـ 320 بيصير ارتفاع بدل عرض. فبالـ media التابلت حط على الـ aside flex: none; عشان يرجع طبيعي وياخد العرض كامل.*/
+ .schedule-layout{
+    flex-direction: column;
+    gap:24px;
+    align-items: stretch;
+   
+ }
+
+ .reminder{
+    /*لغى 320 عرض ورجع البطاقة طبيعية*/
+    flex: none;/*لأنو flex صار عرضو 320 بجنب بعض لما تحول لعمودصار طولي مش عرضي 
+    فبسير الإرتفاع 230 وما ببين الكلام بعدين، هيك بتاخد ارتفاع محتواها بس وبتاخد
+    العرض كامل لأنو الأب ماخد align-item :stretch*/
+
+ }
+}
+
+
+
+@media (max-width: 639px){
+.agenda-box{
+    height: 400px;
+}
+.agenda-title{
+    padding: 16px;
+}
+.agenda-title h2{
+    font-size: 18px;
+}
+
+.session{
+    grid-template-columns: 68px 1fr;
+    gap: 12px;
+    padding: 20px;
+}
+
+.session-detail h3{
+    font-size: 16px;
+}
+
+
+}

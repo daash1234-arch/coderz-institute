@@ -333,7 +333,11 @@ a:focus-visible{
     border: 1px solid var(--primary);
      color: var(--primary);
 }
-
+/* يستعمل schduale, course*/
+.btn-full {
+     width: 100%; 
+    }
+    
 /* ----- بتكرر بين index section2 and courses ---*/
 .section-heading{
     display: flex;
