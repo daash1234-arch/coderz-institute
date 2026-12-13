@@ -1,4 +1,5 @@
-
+@charset "UTF-8";/* عشان التعليقات تطلع بالعربي في dev tools*/
+* { box-sizing: border-box; }/* يجعل الحجم زي ما هو مكتوب تمام */
 /*------page head btn*/
 .section-links{
     display: flex;

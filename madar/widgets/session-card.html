@@ -6,12 +6,25 @@
     <meta charset="UTF-8">
     <!-- يسمح بتناسب الصفحة مع أحجام الشاشات المختلفة -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>معهد Coderz</title>
+    <title>مدار | بطاقة الجلسة الداخلية</title>
     <!-- ربط ملف التنسيق CSS -->
-    <link rel="stylesheet" href="shared.css">
+    <link rel="stylesheet" href="../css/shared.css">
+    <link rel="stylesheet" href="../css/session-card.css">
 </head>
 <body>
+    <div class="lesson-card"> 
+        <h1>جرّب وجهة الرابط</h1> 
+        <p>نفس الموقع، ومستويات مختلفة للفتح.</p>
+        <!---_self بيغيّر الإطار الصغير بس.
+        _parent بيغيّر المعاينة كلها.
+            _top بيغيّر الصفحة كاملة.-->
         
+        <div class="lesson-links">
+            <a href="../courses.html" target="_self">داخل الإطار</a>
+            <a href="../schedule.html" target="_parent">داخل المعاينة</a>
+            <a href="../contact.html" target="_top">في الصفحة كاملة</a>
+       </div>
+    </div>
 </body>
 
 </html>

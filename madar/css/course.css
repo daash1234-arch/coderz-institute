@@ -1,5 +1,7 @@
 @charset "UTF-8";/* عشان التعليقات تطلع بالعربي في dev tools*/
- /*----section 1 head of page---*/
+* { box-sizing: border-box; }/* يجعل الحجم زي ما هو مكتوب تمام */
+
+/*----section 1 head of page---*/
 .nav-link{
     display: flex;
     gap:10px;

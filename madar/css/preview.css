@@ -1,3 +1,5 @@
+@charset "UTF-8";/* عشان التعليقات تطلع بالعربي في dev tools*/
+* { box-sizing: border-box; }/* يجعل الحجم زي ما هو مكتوب تمام */
 body{
     margin: 0;
     padding: 16px;
