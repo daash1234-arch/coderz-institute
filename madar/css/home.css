@@ -1,5 +1,4 @@
 @charset "UTF-8";/* عشان التعليقات تطلع بالعربي في dev tools*/
-* { box-sizing: border-box; }/* يجعل الحجم زي ما هو مكتوب تمام */
 /*------first section S1--------*/
 .index-inner{
     display: grid;
@@ -82,11 +81,29 @@ align-items:flex-start;
 }
 .board-chip{
     display: flex;
+    position: relative;
     margin-top: 32px;
     margin-bottom: 24px;
     gap:12px;
 }
+/*هاي القاعدة بتخفي السهم الصغير (▶) اللي المتصفح بيحطو تلقائياً جنب أي summary.
 
+بـ Chrome و Firefox بيكفي list-style: none على الـ summary.
+بس Safari ما بيسمع لـ list-style، وبيرسم السهم بطريقتو الخاصة عن طريق 
+::-webkit-details-marker، فبدنا نخفيه هو كمان بـ display: none.*/
+summary.chip{
+    cursor: pointer;
+    list-style: none;
+}
+/* عشان يختفي السهم تاع summary*/
+summary.chip::-webkit-details-marker { 
+    display: none;
+}
+/*عشان الكيبورد*/
+summary.chip:focus-visible{
+    outline: 3px solid var(--focuslink);
+    outline-offset: 2px;
+}
 .chip{
     padding: 12px 16px;
      border: 1px solid var(--maincardborder);
@@ -95,8 +112,39 @@ align-items:flex-start;
     color: var(--cardheadersectionsbkg);
     font-weight: 700;
 }
-.active{
+/*حسبة `top: calc(100% + 8px)` على `.chip-info` معناها هيك:
+
+- الشرح عليه `position: absolute`، فبيتموضع بالنسبة لأقرب أب عليه `position: relative`، وهو `.board-chip` (صف الكبسات).
+- `top` بيقيس المسافة من **فوق** الصف لفوق الشرح.
+- **`100%`** هون يعني 100% من **ارتفاع** `.board-chip`. فإذا الكبسات ارتفاعها مثلاً 62px، بيصير `top: 62px`، يعني الشرح بيبلش بالزبط تحت الكبسات.
+- **`+ 8px`** بنزّلو 8 كمان، عشان يكون في فراغ صغير بين الكبسات والشرح وما يلزقو ببعض.
+- يعني بالمثال: 62 + 8 = **70px** من فوق الصف.
+
+**ليش ما كتبنا رقم ثابت؟** لأنو ارتفاع الكبسات بيتغير، فبالموبايل الخط 20 والـ padding أصغر. الـ `100%` بيتغير لحالو مع الارتفاع، والـ 8 بتضل ثابتة.
+
+و`inset-inline: 0` يعني البداية والنهاية صفر، فالشرح بياخد عرض الصف كلّو من اليمين لليسار.*/
+.chip-info{
+    position: absolute;
+    top:calc(100% + 8px);
+    inset-inline: 0;
+    z-index: 3;
+    margin: 0;
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-size: 14px;
+    background-color: var(--cardheadersectionsbkg);
+    color: var(--maintxt);
+}
+.chip.active{
     background-color: var(--primary);
+}
+
+details[open] > summary.chip{
+     background-color: var(--primary);
+}
+
+.board-chip:has(details[open]) details:not([open]) > .chip.active{
+    background-color: transparent;
 }
 /*
 .board-title{
