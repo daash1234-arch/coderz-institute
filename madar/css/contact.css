@@ -1,0 +1,129 @@
+@charset "UTF-8";/* عشان التعليقات تطلع بالعربي في dev tools*/
+* { box-sizing: border-box; }/* يجعل الحجم زي ما هو مكتوب تمام */
+
+.contact-grid{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:24px;
+
+}
+ /*----بطاقة التواصل----*/   
+
+.contact-card{
+    display:flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+
+}
+
+.contact-icon{
+    display: grid;
+    place-items: center;
+    font-size: 24px;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background-color: var(--greenlight);
+    color:var(--primary);
+
+}
+.contact-card h2{
+    font-size: 24px;
+    margin: 0;
+
+}
+ .contact-card p{
+    font-size: 16px;
+    margin: 0;
+    color: var(--secondarytxt);
+ }
+
+.contact-link{
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--primary);
+    text-decoration: none;
+    /*اسمح بلف النص الطويل*/
+    overflow-wrap: anywhere;/*بتسمح للمتصفح يكسر الكلمة الطويلة بأي مكان لما ما يضل إلها مكان.*/
+}
+
+/*----cards question ----*/
+
+.contact-grid h3{
+    font-size: 18px;
+    margin-bottom: 12px;
+
+}
+.contact-txt{
+    font-size: 14px;
+    color: var(--secondarytxt);
+    margin: 0;
+}
+/*-------التنبيهات notice area---*/
+.notice-area{
+    position: relative;
+    height: 220px;
+    margin-bottom: 32px;
+}
+.notice {
+    position: absolute;
+    width: 440px;
+    max-width: calc(100% - 24px);
+    border-radius: 16px;
+    padding: 24px;
+}
+.notice p { 
+    margin: 0; 
+}
+.notice-back{
+    top: 24px;
+    inset-inline-start: 24px;
+    z-index: 1;
+    height: 190px;
+    padding-top: 132px;
+    font-size: 12px;
+    background-color: var(--greenlight);
+}
+.notice-front{
+    top:0;
+    inset-inline-start: 0;
+    z-index: 2;
+    min-height: 150px;
+    background-color: var(--cardheadersectionsbkg);
+    border: 1px solid var(--border);
+    box-shadow: 0 8px 24px rgba(23,43,68,0.08);
+
+}
+.notice-front h3{
+    margin: 10px 0 6px;
+}
+.notice-front p{
+    font-size: 13px;
+    margin: 0;
+}
+
+
+
+    @media (max-width: 639px){
+    
+    .contact-grid{
+        grid-template-columns: 1fr;
+        gap:16px;
+    }
+    /*----notice area--*/
+    .notice-area { 
+        height: 250px;
+     }
+    .notice { 
+        padding: 20px; 
+    }
+    .notice-back {
+         height: 218px;
+          padding-top: 150px;
+         }
+    .notice-front {
+         min-height: 175px; 
+        }
+
+    }

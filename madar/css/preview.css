@@ -1,0 +1,61 @@
+@charset "UTF-8";/* عشان التعليقات تطلع بالعربي في dev tools*/
+* { box-sizing: border-box; }/* يجعل الحجم زي ما هو مكتوب تمام */
+body{
+    margin: 0;
+    padding: 16px;
+    background-color: var(--pagebkg);
+    font-size: 13px;
+    line-height: 1.7;
+}
+.preview-badge{
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.6;
+    padding: 3px 8px;
+    /*رقم كبير كثير للزاوية، أكبر من نص ارتفاع العنصر بكثير. المتصفح بيقصّه لأكبر قيمة ممكنة، فبتصير الجهتين نص دائرة كاملة، والشارة بتطلع كبسولة (حبة دوا) مهما كان طولها*/
+    border-radius: 999px;
+    margin-bottom: 8px;
+    background-color: var(--greenlight);
+    color:var(--primary);
+
+}
+
+h1{
+    font-size: 18px;
+    line-height: 1.3;
+    font-weight: 700;
+    margin: 0 0 8px;
+    letter-spacing: -1px;/*بتقرّب الحروف من بعض بمقدار 1px، فالعنوان بيطلع أضيق ومشدود شوي.*/
+
+}
+p{
+    font-size: 13px;
+    color:var(--secondarytxt);
+    margin: 0 0 12px;
+
+}
+iframe{
+    display: block;
+    width: 100%;
+    height: 190px;
+    border:1px solid var(--border);
+    border-radius: 10px;
+    background-color: var(--cardheadersectionsbkg);
+}
+
+
+
+
+@media (max-width: 400px){
+    body {
+        padding: 12px;
+    }
+     h1{
+        font-size: 16px;
+     }
+     iframe{
+        height: 240px;
+     }
+
+}

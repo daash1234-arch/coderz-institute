@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+ <html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- يسمح بتناسب الصفحة مع أحجام الشاشات المختلفة -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>مدار | تفاصيل الدورة</title>
+    <!-- ربط ملف التنسيق CSS -->
+    <link rel="stylesheet" href="css/shared.css">
+    <link rel="stylesheet" href="css/course.css">
+</head>
+<body>
+        <!------------------header site-->    
+    <header class="site-header">
+            <div class="container header-inner">
+                <!--  logo  -->
+                <a class="brand-mark" href="index.html">
+                    <span class="logo" >م</span>
+                    <div class="brand-name">
+                        <strong class="brand">مدار</strong>
+                        <small class="object">مساحة لتوسيع مهاراتك</small>
+                    </div>    
+                </a>
+                
+                    <nav aria-label="التنقل الرئيسي">
+                    <ul class="header-link">
+                        <li><a href="index.html"  >الرئيسية</a> </li> 
+                        <li><a href="courses.html" >الدورات</a>  </li>
+                        <li><a href="course.html" aria-current="page">تفاصيل الدورة</a> </li>
+                        <li><a href="schedule.html">البرنامج</a> </li>
+                        <li><a href="contact.html">تواصل معنا</a> </li>
+                    </ul>
+
+                </nav>
+            </div>
+
+        </header>
+<main>
+    <!----section 1 head of page-->
+    <div class="container page-head">
+        <nav class="nav-link" aria-label="مسار التنقل">
+                <a href="index.html" >الرئيسية</a>
+                <span>/</span>
+                <a href="courses.html">الدورات</a> 
+                <span>/</span>
+                <span>أساسيات تطوير الويب</span>
+            
+        </nav>
+        <div >
+            <span class="badge">المسار الأساسي</span>
+            <h1>أساسيات تطوير الويب</h1>
+            <p>تعلّم كيف تبني موقعًا واضحًا ومتجاوبًا، من هيكل الصفحة إلى آخر تفصيلة.</p>
+        </div>
+    </div>
+    <!-----setion 2 and aside summary card -->
+    <div class="container course-inner">
+       <!---- aside card لأنو مطلوب يكون الأول في التابلت-->
+        <aside class="card summary">
+                <span class="badge badge-special">تعلّم بالتطبيق</span>
+                <div class="price">
+                    <strong>60</strong>
+                    <span>دينار</span>
+                </div>
+                <small>دورة تدريبية افتراضية</small>
+                <div class="summary-list">
+                    <div class="course-detail">
+                        <span>المدة</span>
+                        <strong>6 أسابيع</strong>
+                    </div>
+
+                    <div class="course-detail">
+                        <span>اللقاءات</span>
+                        <strong>12 لقاء</strong>
+                    </div>
+
+                    <div class="course-detail">
+                        <span>المستوى</span>
+                        <strong>مبتدئ</strong>
+                    </div>
+                </div>  
+                <div class="btn-aside">
+                    <a class="btn btn-primary" href="schedule.html#week-1">شاهد المواعيد</a>
+                    <a class="btn btn-secondary" href="assets/guide.pdf" download>تحميل دليل الدورة</a>
+                    
+                </div>
+                <a class="summary-link" href="#syllabus" >انتقل إلى خطة التعلّم ↓</a>
+        </aside>
+     
+        <div class="course-contant">
+              <!----section 1 object-->
+            <div class="card course-object">
+                <h2>ما الذي ستبنيه؟</h2>
+                <p>صفحات منظمة، بطاقات مرنة، وتنقلات تعمل بين أجزاء الموقع. ستتعلم اتخاذ قرارات واضحة، واختبارها بدل الاكتفاء بالشكل الأول.</p>
+                <ul class="object-list">
+                    <li>كتابة محتوى HTML واضح ومنظم.</li>
+                    <li>بناء تصميم يتكيّف مع مساحة الشاشة.</li>
+                    <li>إعادة استخدام المكونات في أكثر من صفحة.</li>
+                </ul>
+            </div>
+            <!---------sestion 3 خطة التعلم syllabus خطة التعلم-->
+            <section class="section-plan" id="syllabus">
+                <h2>خطة التعلّم</h2>
+                <ol class="syllabus"><!--استخدمنا ol لأنها قائمة مرتبة بأرقام!-->
+                    <!--كل درس هو syllabus row -->
+                    <li class="syllabus-row">
+                        <span class="plan-num">01</span>
+                        <div >
+                            <h3>لغة الصفحة</h3>
+                            <p>عناصر HTML، النصوص، القوائم، الصور والروابط.</p>
+                        </div>
+                    </li>
+                    <li class="syllabus-row">
+                        <span class="plan-num">02</span>
+                        <div>
+                            <h3>الشكل والمساحة</h3>
+                            <p>الألوان والخطوط وBox Model وحدود العناصر.</p>
+                        </div>
+                    </li>
+                     <li class="syllabus-row">
+                        <span class="plan-num">03</span>
+                        <div>
+                            <h3>ترتيب مرن</h3>
+                            <p>Flexbox وGrid ومحاذاة العناصر داخل الخلايا.</p>
+                        </div>
+                    </li>
+                    <li class="syllabus-row">
+                        <span class="plan-num">04</span>
+                        <div>
+                            <h3>المكان والتمرير</h3>
+                            <p>Positioning وOverflow وقراءة المحتوى الطويل.</p>
+                        </div>
+                    </li>
+                    <li class="syllabus-row">
+                        <span class="plan-num">05</span>
+                        <div>
+                            <h3>صفحات مترابطة</h3>
+                            <p>المسارات النسبية ووجهات الروابط والإطارات.</p>
+                        </div>
+                    </li>
+                    <li class="syllabus-row">
+                        <span class="plan-num">06</span>
+                        <div>
+                            <h3>مشروع متكامل</h3>
+                            <p>مكونات مشتركة واختبار الشاشات ثم تسليم العمل.</p>
+                        </div>
+                    </li>
+                </ol>
+                   
+            </section>
+
+
+            <!----section 4 المعاينه ifram-->
+            <section class=" card preview-box">
+                <h2>معاينة مساحة التعلّم</h2>
+                <p>جرّب الروابط داخل المعاينة، ولاحظ أين تفتح الصفحة.</p>
+                <iframe src="widgets/preview.html" title="معاينة مساحة التعلّم"></iframe>
+            </section>
+
+            <!----section 5   resourcesالمصادر-->
+            <section>
+                <h2 class="source-name">مصادر تكمّل رحلتك</h2>
+                <div class="resources">
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a" target="_blank" rel="noopener">مرجع روابط HTML ↗</a>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Box_alignment" target="_blank" rel="noreferrer">مرجع محاذاة Grid ↗</a>
+                </div>
+            </section>    
+        </div>
+    </div>
+     
+
+  
+
+    
+</main>
+
+         <!------footer site-->
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <div class="info">
+                    <strong class="brand">مدار</strong>
+                    <small class="object">نتعلّم بخطوات واضحة، ونحوّل المعرفة إلى صفحات نستطيع مشاركتها.</small> 
+                    <small class="object">أكاديمية افتراضية لأغراض التدريب.</small>
+                </div>
+                <!----first list-->
+                <nav class="name-list">
+                    <strong class="discover">اكتشف</strong>
+                    <ul class="nav-list">
+                        <li><a href="courses.html" >كل الدورات</a>  </li>
+                        <li><a href="schedule.html">برنامج اللقاءات</a> </li>
+                        <li><a href="course.html#syllabus">خطة التعلّم</a> </li>
+                    </ul>
+                </nav>
+                <!---second list-->
+                <nav class="name-list">
+                    <strong class="discover">روابط مفيدة</strong>
+                    <ul class="nav-list">
+                        <!---download هي خاصية (attribute) بتحطها على الرابط:-->
+                        <!--بدون download: لما تكبس، المتصفح غالباً بيفتح الـ PDF بتبويب ويعرضه.
+                     مع  download: المتصفح بينزّل الملف على الجهاز بدل ما يفتحه.-->
+                        <li><a href="assets/guide.pdf" download >تحميل دليل الدورة</a>  </li>
+                        <li><a href="contact.html#faq">الأسئلة المتكررة</a> </li>
+                        <li><a href="contact.html">تواصل معنا</a> </li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="container footer-bottom">
+                <!----&amp;  for & sympol-->
+                    <span>مدار | مشروع نهائي HTML &amp; CSS</span>
+                    <span>من الفكرة إلى صفحة متكاملة</span>
+            </div>  
+        </footer>
+
+        <!-- sticky circle help-->
+         <!--لـ aria-label مهم لأن "؟" لحالها ما بتشرح وين بيروح الرابط.-->
+   
+            <a class="help-float" href="contact.html" aria-label="المساعدة والتواصل">؟</a>
+      
+</body>
+
+</html>

@@ -1,0 +1,574 @@
+@charset "UTF-8";/* عشان التعليقات تطلع بالعربي في dev tools*/
+* { box-sizing: border-box; }/* يجعل الحجم زي ما هو مكتوب تمام */
+ul {
+  margin: 0;
+  padding: 0;
+}
+:root{
+--pagebkg:#F5F7FB;
+--cardheadersectionsbkg:#ffffff;
+--greenlight:#E1F3EF;
+--maintxt:#172B44;
+--footerbkg:#172B44;
+--secondarytxt:#526477;
+--border:#D7E0EA;
+--primary:#0F766E;
+--primary-hover:#115E59;
+--focuslink:#F59E0B;
+--badgebkg:#FFF4D6;
+--badgetxt:#805000;
+--txtdarkerbkg:#CBD5E1;
+--footerborder:#415268;
+--maincardborder:#536579;
+
+
+
+}
+
+
+/* ---------- 1) Base (whole page) ---------- */
+
+
+body {
+  margin: 0;
+  font-family: Tahoma, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  background-color:var(--pagebkg) ;
+  color: var(--maintxt);
+  
+}
+
+
+/* "أي فقرة قبلها فقرة مباشرة". هيك الفقرة الأولى ما بتاخد مسافة زيادة من فوق، وآخر فقرة ما بتعمل فراغ تحتها جوّا البطاقة.*/
+/*المسافه 12px اذا كان فقرتين وراء بعض*/
+p + p {
+  margin-top: 12px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+
+h1{ 
+    font-size: 40px;
+    line-height: 1.3;
+     margin-top: 8px;
+    margin-bottom: 12px;
+    font-weight: 700;
+    }
+h2{
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+h3{
+    font-size: 20px;
+    line-height: 1.5;
+    font-weight: 700;
+}
+
+/* لإزاله النقاط او اي شي في List*/
+ul{
+        list-style: none;
+}
+
+/*----عنوان القسم الصغير وهو السطر الأخضر فوق العنوان الكبير*/
+.eyebrow {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.2px;/*---تباعد بين الحروف حسب ما هو مطلوب*/
+  color:var(--primary);
+}
+
+/*------------section block-------------*/
+.section{
+    padding-block: 48px;
+}
+
+
+/* ---------- 2) Shared (used in more than one section) ---------- */
+
+.container { 
+    /*"حد أقصى 1120px" و"عرض النافذة ناقص 48px"*/
+    /*يعني بيضل 24px فاضية من كل جهة.*/
+    /*max-width: 1120px;*/
+    width: min(1120px, 100% - 48px); 
+    margin-inline: auto; }
+
+/* ---------- 3) Header ---------- */
+.site-header {
+ background-color:var(--cardheadersectionsbkg) ;
+border-bottom: 1px solid var(--border);
+}
+
+.header-inner{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    min-height: 88px; 
+    gap:24px;
+    flex-wrap: wrap;
+}
+
+.brand-mark{
+    display: flex;
+    align-items: center;
+    gap:10px;
+    color: var(--maintxt);
+    text-decoration: none;
+}
+
+.logo{
+   
+   display: grid;
+   place-items:center;
+    font-size: 20px;
+    width: 40px;
+    height:40px;
+    border-radius: 12px;
+    background-color: var(--primary);
+    color: var(--cardheadersectionsbkg);
+    
+}
+
+.brand-name{
+    display: flex;
+    flex-direction: column;
+}
+.brand{
+    font-size: 24px;
+     line-height: 1.2;
+     margin-bottom: 0;
+  
+}
+
+.object{
+    font-size: 11px;
+    color: var(--secondarytxt);
+}
+
+.header-link{
+    display:flex;
+    gap:8px;
+    flex-wrap: wrap;
+}
+.header-link a{
+    /* حطينا display: block
+     لأن الرابط عنصر inline، والـ padding
+      العمودي ما بياخد مكانه صح بدونه.
+      ما بشتغلو مع بعضinline and padding     */
+    display: block;
+    font-size: 14px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    color: var(--secondarytxt);
+    text-decoration: none;
+}
+.header-link a:hover {
+    background-color: var(--greenlight);
+    color: var(--primary);
+}
+
+/*-------------عندما نشغل tab keyboard ----*/
+a:focus-visible{
+   outline: 3px solid var(--focuslink); 
+   outline-offset: 4px;
+ }
+
+
+ /* aria-current="page" هاي لتحديد اسم الصفحة إلى انت واقف عليها
+ أول ما تفتح الصفحه*/
+ .header-link a[aria-current="page"] {
+     background-color: var(--greenlight);
+     color: var(--primary);
+    font-weight: 700;
+}
+
+/*-------footer-----*/
+
+.site-footer{
+    margin-top: 48px;
+    padding-top: 40px;
+    padding-bottom: 96px;
+    background-color: var(--footerbkg);
+
+}
+.footer-inner{
+    display:grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 32px;
+       
+}
+
+
+.info, .name-list{
+    display:flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.info .brand{
+    font-size: 24px;
+     line-height: 1.2;
+    color:var(--cardheadersectionsbkg);
+}
+.info .object{
+    font-size: 13px;
+    color: var(--txtdarkerbkg);
+}
+
+.nav-list{
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    gap: 8px;
+    color: var(--txtdarkerbkg);
+    
+}
+
+.nav-list a{
+     text-decoration: none;
+     color: var(--cardheadersectionsbkg);
+}
+.discover{
+    font-size: 16px;
+    color: var(--cardheadersectionsbkg);
+}
+
+.footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid var(--footerborder);
+    color: var(--txtdarkerbkg);
+    font-size: 12px;
+    flex-wrap: wrap;/* يلتف عند الحاجة*/
+}
+
+/*  ----float-help sticky circle علامة الإستفهام لكل الصفحات*/
+.help-float{
+    position: fixed;
+    bottom: 20px;
+    inset-inline-end: 20px;
+    /* استخدمنا grid بدل flex عشان نستخدم 
+    place-items بدل align-items and jutify-item في flex*/
+    display: grid;
+    place-items: center;
+    z-index: 10;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: var(--primary);
+    color: var(--cardheadersectionsbkg);
+    font-size: 22px;
+    font-weight: 700;
+    text-decoration: none;
+}
+/*-----normal badge-----*/
+.badge{
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.6;
+    border-radius: 999px;
+    background-color: var(--greenlight);
+    color: var(--primary);
+
+}
+/*--- special course.html and another*/
+.badge-special{
+  background-color: var(--badgebkg);
+  color: var(--badgetxt);
+
+ }
+
+
+/*-------------------button shared to all files-----*/
+/*------- لما يكون زرين جنب بعض -----*/
+.btn-group{
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+
+}
+
+.btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 14px;
+    line-height: 1.6;
+    font-weight: 700;
+    padding: 10px 20px;
+    min-height: 44px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+.btn-primary{
+    background-color: var(--primary);
+    color: var(--cardheadersectionsbkg);
+    border: 1px solid var(--primary);
+}
+.btn-primary:hover{
+    background-color: var(--primary-hover);
+     border: 1px solid var(--primary-hover);
+}
+
+.btn-secondary{
+     background-color: var(--cardheadersectionsbkg);
+     border: 1px solid var(--border);
+     color: var(--maintxt);
+}
+
+.btn-secondary:hover{
+    border: 1px solid var(--primary);
+     color: var(--primary);
+}
+/* يستعمل schduale, course*/
+.btn-full {
+     width: 100%; 
+    }
+    
+/* ----- بتكرر بين index section2 and courses ---*/
+.section-heading{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;/*منشان الرابط ينزل لتحت*/
+    margin-bottom: 24px;/*المسافه بين العنوان والكروت*/
+    gap:16px;
+    flex-wrap: wrap;
+}
+
+.section-heading h2{
+        margin-block: 8px;
+}
+
+.section-heading a{
+    color: var(--primary);
+    text-decoration: none;
+} 
+ 
+.section-heading p{
+    margin-block: 0;
+}
+
+/*---- cards-----*/
+
+.grid-3{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 24px;
+
+}
+ 
+.card{
+    background-color: var(--cardheadersectionsbkg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.course-card{
+    display: flex;
+    flex-direction: column;
+    gap:16px;
+}
+.course-card:hover{
+    border-color: var(--primary);
+    box-shadow: 0 8px 24px rgba(23, 43, 68, 0.08);
+}
+
+.course-art{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 112px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: var(--greenlight);
+    position: relative;/* تستخدم فقط اذا احتجنا نغير الشاره*/
+
+}
+.course-name{
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.badge-art{
+    background-color: var(--cardheadersectionsbkg);
+}
+.card-detail p{
+    font-size: 14px;
+   margin-bottom: 0;
+    color: var(--secondarytxt);
+}
+.card-detail h3 { 
+    margin-bottom: 8px;
+ }
+
+.course-meta{
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--secondarytxt);
+    padding-top: 16px;
+    margin-top: auto;/* هي اللي بتدفعه هو والزر لتحت، فبيضلوا بنفس المستوى بالكروت الثلاث حتى لو وصف كرت أطول من التاني.*/
+
+}
+
+/*--section4  شريط الدعوة بتكرر في index courses course contact*/  
+.cta{
+    display: flex;
+    background-color: var(--greenlight);
+    padding: 24px;
+    border-radius: 16px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    
+}
+.cta h3{
+    margin: 0;
+}
+.cta p{
+    font-size: 14px;
+    margin-top: 6px;
+    margin-bottom: 0;
+    color: var(--secondarytxt);
+}
+/*  courses html*/
+/*------page head in courses course contact متكرر بثلاث ملفات */
+.page-head{
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-top:40px;
+    padding-bottom: 32px;
+}
+.page-head p{
+    color:var(--secondarytxt);
+    margin-bottom: 0;
+}
+
+.page-head .eyebrow { 
+    color: var(--primary); 
+}
+
+
+
+/*     tablet--*/
+
+@media (max-width: 1023px){
+    h1{ 
+    font-size: 40px;
+    }
+
+    /*-------header---*/
+.header-link{
+ gap:4px;
+    }
+.header-link a{
+    padding: 8px ;
+   
+    }
+.header-inner{
+    gap:16px;
+    flex-wrap: wrap;
+    }
+/*-------cards----*/
+.grid-3{
+    grid-template-columns: repeat(2,1fr);
+    }
+}
+
+/***  mobile---*/
+
+@media (max-width: 639px){
+   /*على الموبايل الحاوية بتصير 100% - 32px، يعني 16px من كل جهة بدل 24.*/
+   /*هيك بتصير الحاوية 288، والمساحة جوا اللوحة 254، والشبكة (252)*/ 
+   /*كل الصفحة بتصير مطابقة للريفرنس على 390، لأنه هناك محسوبة على 16px من الجهتين.*/
+   .container { width: min(1120px, 100% - 32px); }
+    h1{ 
+    font-size: 30px;
+    letter-spacing: -1px;/*---تباعد بين الحروف حسب ما هو مطلوب*/
+    }
+h2{
+    font-size: 24px;
+
+}
+h3{
+    font-size: 18px;
+}
+.section{
+    padding-block: 32px;
+}
+/*-------header------*/
+.header-inner{
+    gap:12px;
+    flex-wrap: wrap;
+}
+.brand{
+    font-size: 22px;
+}
+.header-link{
+ gap:4px;
+}
+.header-link a{
+    font-size:13px;
+    padding: 7px 9px;
+   
+}
+
+nav { width: 100%; }
+
+/*-------footer-----*/
+
+.site-footer{
+    
+    margin-top:32px;
+    }
+
+.footer-inner{
+    grid-template-columns: 1fr;
+    gap:24px;
+    }
+
+/*-------buttons*/
+    .btn{
+        padding: 10px 16px;
+    } 
+    .btn-group{
+    gap: 8px;
+    }
+/*---cards--*/
+ .grid-3{
+    grid-template-columns: 1fr;
+    gap:16px;
+    }
+    .card{
+        padding: 20px;
+    }
+    .course-art{
+    height: 96px;
+    }
+    /*section 4*/
+    .cta{
+        flex-direction: column;
+        align-items: flex-start;/*كل إشي بيلزق بالبداية (اليمين)*/
+    }
+}   
+/*
+ {
+  outline: 1px solid red;
+}*/
